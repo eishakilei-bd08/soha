@@ -14,6 +14,8 @@
 
 #EXTINF:-1,জয়েন করুন টেলিগ্রামে
 https://www.googleapis.com/drive/v3/files/1q11lbOZvYXcA-TvBRQOrxOT9fm-YnQWj?alt=media&key=AIzaSyBIROBpb9p49Fpikb7NPGpStBdGrsBZjwQ
+#EXTINF:-1 tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/12/t-sports.jpg" group-title="Sports",T Sports
+http://103.205.132.29:8081/T-Sports-FHD/index.m3u8
 #EXTINF:-1 group-title="SKO💧" tvg-logo="https://imglink.cc/cdn/kIiut6WBq0.jpg", Bein XSTRA
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1,star BD
